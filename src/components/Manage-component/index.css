@@ -1,0 +1,26 @@
+.quick-contact-sticky {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1030;
+    transition: all 0.3s ease;
+}
+
+.quick-contact-sticky {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    z-index: 1030;
+    transition: all 0.3s ease;
+}
+
+.home-manage-card a {
+    background-color: #86a26f;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+
+.home-manage-card a:hover {
+    background-color: #86a66c;
+    color: white;
+}

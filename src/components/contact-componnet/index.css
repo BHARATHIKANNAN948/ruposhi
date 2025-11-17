@@ -1,0 +1,134 @@
+.contact-page-header {
+        background: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)), url(../../assets/img/contact/contact-4.jpg) center center no-repeat !important;
+
+}
+
+.contact-popup-submit-btn{
+        padding: 5px 30px !important;
+        border-radius: 5px;
+}
+
+
+.contact-us-map-card {
+  box-shadow: 0 0 16px 0 rgba(0,0,0,0.32);
+  cursor: pointer;
+  position: relative;
+  transform-origin: center;
+  border-radius: 5px;
+  /* // easeOutQuart */
+  transition: all 400ms cubic-bezier(0.165, 0.84, 0.44, 1);
+  margin: 0 16px 0 0;
+  
+  &:last-child {margin: 0;}
+  
+  &:hover {
+    transform: scale(1.05);
+  }
+  
+  .content {
+    padding: 40px 24px 48px 24px;
+    position: relative;
+
+    h1,
+    p {
+      transition: all 400ms cubic-bezier(0.445, 0.05, 0.55, 0.95);
+
+      &.copy {
+        margin: 16px 0 0 0;
+      }
+
+    }
+
+  }
+  
+  &.split {
+    height: 480px;
+    background: rgba(22, 22, 22, 0.8);
+    
+    &:before {
+      content: '';
+      width: 100%;
+      height: 0;
+      background: #f3f3f3;
+      position: absolute;
+      bottom: 0;
+      transform-origin: bottom;
+      /* // easeOutQuart */
+      transition: all 250ms cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+    
+    &:hover {
+
+      &:before {
+        height: 277px;
+      }
+
+    }
+    
+    .image {
+      display: block;
+      position: relative;
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+
+    }
+    
+  }
+  
+  &.full {
+    height: 407px;
+    background: #161616;
+    overflow: hidden;
+    
+    .content {
+      position: absolute;
+      z-index: 1;
+      bottom: 40px;
+      padding: 0 24px;
+      transition: all 400ms cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+    
+    &:hover {
+
+      .content {
+        bottom: 56px;
+      }
+
+    }
+    
+    .image {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      
+      img {
+        height: 480px;
+        width: auto;
+      }
+      
+      &:before {
+        content: '';
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 100%);
+        position: absolute;
+      }
+      
+    }
+    
+  }
+  
+}
+
+.visit-contact-card-btn{
+        background-color: transparent;
+        border: 0;
+}
+
+.visit-contact-card-btn:hover{
+    color: white;
+}

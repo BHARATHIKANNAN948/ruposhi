@@ -1,0 +1,75 @@
+.nav-bar {
+  transition: all 0.4s ease-in-out;
+}
+
+.navbar {
+  background-color: #6383e8;
+}
+
+@media (max-width:768px) {
+  .navbar {
+    background-color: white;
+  }
+
+  .navbar-light .navbar-nav .nav-link:hover,
+  .navbar-light .navbar-nav .nav-link.active {
+    color: #6383e8 !important;
+  }
+  .top-nav-no:hover{
+    color: #6383e8 !important;
+  }
+}
+
+/* Mega menu full width fix */
+.navbar .dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.navbar .dropdown-menu.mega-menu {
+  width: 100%;
+  left: 0;
+  right: 0;
+  top: 100%;
+  /* navbar ku keela align agum */
+  border-radius: 0;
+  /* optional, neat look */
+}
+
+
+.top-nav-drop-para {
+  font-size: 15px;
+  padding: 0;
+  margin: 0;
+  border-bottom: 1px solid lightgray;
+  padding-bottom: 5px;
+}
+
+.top-nav-drop-items-route {
+  color:rgb(82, 82, 82);
+  font-size: 15px;
+  font-weight: lighter !important;
+}
+
+.top-nav-drop-items-route:hover {
+  color: rgb(77, 76, 76);
+}
+
+.top-nav-drop-icon {
+  font-size: 12px;
+  color: #6383e8;
+}
+
+.top-nav-explore-btn {
+  border: 0;
+  background-color: transparent;
+  color: #6383e8;
+  font-weight: 700;
+}
+
+.top-nav-no:hover{
+  color: black !important;
+}
+
+.btn-sm-square:hover {
+   color: #6383e8 !important;
+}
